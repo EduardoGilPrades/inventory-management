@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -106,6 +107,9 @@ export default {
     title: 'Orders',
     description: 'View and manage customer orders',
     allOrders: 'All Orders',
+    submittedOrders: 'Submitted Orders',
+    noSubmittedOrders: 'No restock orders have been submitted yet.',
+    goToRestocking: 'Create a restock order',
     totalOrders: 'Total Orders',
     totalRevenue: 'Total Revenue',
     avgOrderValue: 'Avg Order Value',
@@ -125,7 +129,10 @@ export default {
       totalValue: 'Total Value',
       status: 'Status',
       expectedDelivery: 'Expected Delivery',
-      actualDelivery: 'Actual Delivery'
+      actualDelivery: 'Actual Delivery',
+      leadTime: 'Lead Time (days)',
+      submittedDate: 'Submitted',
+      totalCost: 'Total Cost'
     }
   },
 
@@ -188,6 +195,38 @@ export default {
     }
   },
 
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Set a budget and review recommended restock quantities based on forecasted demand',
+    budget: 'Budget',
+    remaining: 'Remaining Budget',
+    selectedItems: 'Selected Items',
+    totalCost: 'Total Cost',
+    maxLeadTime: 'Max Lead Time',
+    days: 'days',
+    recommendations: 'Recommended Restock Items',
+    table: {
+      include: 'Include',
+      sku: 'SKU',
+      itemName: 'Item Name',
+      trend: 'Trend',
+      quantity: 'Quantity',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time (days)'
+    },
+    placeOrder: 'Place Order',
+    alreadySubmitted: 'This order has already been submitted. Change the budget or selection to place another order.',
+    placing: 'Placing order...',
+    success: 'Order {orderNumber} submitted successfully.',
+    viewOrders: 'View orders',
+    error: 'Failed to place the order. Please try again.',
+    loadError: 'Failed to load demand forecasts',
+    filtersNote: 'Global filters do not apply here because forecast items have no warehouse or category.',
+    noRecommendations: 'The budget is too low to recommend any items. Increase the budget to see recommendations.'
+  },
+
   // Filters
   filters: {
     timePeriod: 'Time Period',
@@ -204,6 +243,7 @@ export default {
     shipped: 'Shipped',
     processing: 'Processing',
     backordered: 'Backordered',
+    submitted: 'Submitted',
     inStock: 'In Stock',
     lowStock: 'Low Stock',
     adequate: 'Adequate'
