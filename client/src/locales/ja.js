@@ -6,6 +6,7 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '補充発注',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },
@@ -106,6 +107,9 @@ export default {
     title: '注文',
     description: '顧客注文の表示と管理',
     allOrders: 'すべての注文',
+    submittedOrders: '送信済み発注',
+    noSubmittedOrders: '送信済みの補充発注はまだありません。',
+    goToRestocking: '補充発注を作成',
     totalOrders: '総注文数',
     totalRevenue: '総収益',
     avgOrderValue: '平均注文額',
@@ -125,7 +129,10 @@ export default {
       totalValue: '合計金額',
       status: 'ステータス',
       expectedDelivery: '予定配達日',
-      actualDelivery: '実際の配達日'
+      actualDelivery: '実際の配達日',
+      leadTime: 'リードタイム（日）',
+      submittedDate: '送信日',
+      totalCost: '合計コスト'
     }
   },
 
@@ -188,6 +195,38 @@ export default {
     }
   },
 
+  // Restocking
+  restocking: {
+    title: '補充発注',
+    description: '予算を設定し、需要予測に基づく推奨補充数量を確認します',
+    budget: '予算',
+    remaining: '残り予算',
+    selectedItems: '選択中の品目',
+    totalCost: '合計コスト',
+    maxLeadTime: '最大リードタイム',
+    days: '日',
+    recommendations: '推奨補充品目',
+    table: {
+      include: '含める',
+      sku: 'SKU',
+      itemName: '品名',
+      trend: 'トレンド',
+      quantity: '数量',
+      unitCost: '単価',
+      lineTotal: '小計',
+      leadTime: 'リードタイム（日）'
+    },
+    placeOrder: '発注する',
+    alreadySubmitted: 'この注文は送信済みです。別の注文を行うには予算または選択を変更してください。',
+    placing: '発注中...',
+    success: '発注 {orderNumber} を送信しました。',
+    viewOrders: '注文を表示',
+    error: '発注に失敗しました。もう一度お試しください。',
+    loadError: '需要予測の読み込みに失敗しました',
+    filtersNote: '予測品目には倉庫やカテゴリがないため、グローバルフィルターはここには適用されません。',
+    noRecommendations: '予算が少なすぎて推奨できる品目がありません。予算を増やしてください。'
+  },
+
   // Filters
   filters: {
     timePeriod: '期間',
@@ -204,6 +243,7 @@ export default {
     shipped: '出荷済み',
     processing: '処理中',
     backordered: 'バックオーダー',
+    submitted: '送信済み',
     inStock: '在庫あり',
     lowStock: '在庫僅少',
     adequate: '適量'
@@ -328,6 +368,13 @@ export default {
 
   // Product Names
   productNames: {
+    'Industrial Widget Type A': '産業用ウィジェット タイプA',
+    'Steel Bearing Assembly': 'スチールベアリング組立',
+    'High-Temperature Gasket': '耐熱ガスケット',
+    'Electric Motor 5HP': '電動モーター 5HP',
+    'Oil Filter Cartridge': 'オイルフィルターカートリッジ',
+    'Pressure Relief Valve': '圧力逃し弁',
+    'Logic Controller Board': 'ロジックコントローラーボード',
     'Single Layer PCB Assembly': '単層PCB組立',
     'Dual Layer PCB Assembly': '二層PCB組立',
     'Multi Layer PCB Assembly': '多層PCB組立',
